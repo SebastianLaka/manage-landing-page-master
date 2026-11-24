@@ -8,7 +8,7 @@ const props = defineProps<{
 }>()
 </script>
 <template>
-  <ul class="footer-items">
+  <ul class="footer-items" aria-label="Footer navigation">
     <li v-for="footeritem in footerItems" :key="footeritem.id" class="footer-items__item">
       <a href="#" class="footer-items__item--link">{{ footeritem.title }}</a>
     </li>

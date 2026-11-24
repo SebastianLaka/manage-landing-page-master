@@ -18,7 +18,7 @@ const featuresItems = [
   {
     id: 3,
     cardNumber: '03',
-    title: ' Everything you need in one place',
+    title: 'Everything you need in one place',
     content:
       'Stop jumping from one service to another to communicate, store files, track tasks and share documents. Manage offers an all-in-one team productivity solution.',
   },

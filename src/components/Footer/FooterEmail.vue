@@ -13,6 +13,9 @@ const validateMail = useValidationStore()
           placeholder="Updates in your inbox"
           v-model="validateMail.eEmail"
           :class="{ 'has-error': validateMail.error }"
+          id="e-mail-validation"
+          :aria-invalid="Boolean(validateMail.error)"
+          :aria-describedby="validateMail.error ? 'email-error' : undefined"
         />
       </label>
 

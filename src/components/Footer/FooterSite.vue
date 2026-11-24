@@ -73,7 +73,7 @@ const validateMail = useValidationStore()
       <div class="validation-zone">
         <div class="actions">
           <FooterEmail />
-          <FooterButton class="actions__cta" type="submit" @click="validateMail.validation"
+          <FooterButton class="actions__cta" type="submit" @click="validateMail.validation" aria-label="Subscribe to newsletter"
             >Go</FooterButton
           >
         </div>

@@ -16,6 +16,7 @@ const props = defineProps<{
       class="mobile-nav-container"
       :class="{ 'is-open': !store.isMenuOpen }"
       v-show="!store.isMenuOpen"
+      aria-label="Mobile navigation"
     >
       <li v-for="item in navItems" :key="item.id" class="mobile-nav-container__nav-item">
         <a href="#" class="mobile-nav-container__nav-item--link">{{ item.title }}</a>
@@ -23,7 +24,7 @@ const props = defineProps<{
     </ul>
   </Transition>
 
-  <ul class="desktop-nav-container">
+  <ul class="desktop-nav-container" aria-label="Mobile navigation">
     <li v-for="item in navItems" :key="item.id" class="desktop-nav-container__nav-item">
       <a href="#" class="desktop-nav-container__nav-item--link">{{ item.title }}</a>
     </li>

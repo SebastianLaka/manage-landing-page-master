@@ -10,15 +10,15 @@ const props = defineProps<{
 }>()
 </script>
 <template>
-  <div class="features">
-    <div class="feature-card" v-for="item in featureItems" :key="item.id">
+  <ol class="features">
+    <li class="feature-card" v-for="item in featureItems" :key="item.id">
       <div class="feature-card-header">
-        <p class="feature-card-header__number">{{ item.cardNumber }}</p>
+        <span class="feature-card-header__number" aria-hidden="true">{{ item.cardNumber }}</span>
         <h3 class="feature-card-header__title">{{ item.title }}</h3>
       </div>
       <p class="feature-card__description">{{ item.content }}</p>
-    </div>
-  </div>
+    </li>
+  </ol>
 </template>
 <style lang="scss" scoped>
 @use '@/assets/scss/mixins.scss' as *;

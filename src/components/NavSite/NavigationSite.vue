@@ -33,14 +33,14 @@ const navItems = ref([
 ])
 </script>
 <template>
-  <nav class="nav-site wrapper">
+  <nav class="nav-site wrapper" aria-label="Nav">
     <div v-if="!store.isMenuOpen" class="nav-overlay" @click="store.toggleIcon"></div>
     <a class="logo-box" href="#">
       <Logo :is-white="isWhite" width="180" height="30" class="logo-box__logo" />
     </a>
-    <NavElements :nav-items="navItems" />
+    <NavElements :nav-items="navItems"/>
     <NavButton class="nav-site__desktop-cta">Get Started</NavButton>
-    <NavButton @click="store.toggleIcon" class="nav-site__mobile-nav-button">
+    <NavButton @click="store.toggleIcon" class="nav-site__mobile-nav-button" :aria-expanded="!store.isMenuOpen" :aria-label="store.isMenuOpen ? 'Open menu' : 'Close menu'" aria-controls="mobile-nav">
       <img
         :src="store.isMenuOpen ? IconHamburger : IconClose"
         alt="Mobile menu for toggle with site navigation"
