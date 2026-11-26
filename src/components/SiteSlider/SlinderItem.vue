@@ -25,7 +25,7 @@ const props = defineProps<{
         :image-item="reviewItem.reviewerImage"
       />
     </div>
-    <h3 class="slider-item__reviewer-name">{{ reviewItem.reviewerName }}</h3>
+    <h2 class="slider-item__reviewer-name">{{ reviewItem.reviewerName }}</h2>
     <p class="slider-item__description">{{ reviewItem.content }}</p>
   </div>
 </template>
