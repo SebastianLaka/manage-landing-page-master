@@ -15,10 +15,11 @@ import ReviewButton from '../ReuseableComponents/ButtonSite.vue'
 @use '@/assets/scss/colors.scss' as *;
 .reviews {
   @include flex-layout($flex-direction: column, $align-items: center);
-  @include set-gap(0, 6em);
+  @include set-gap(0, 2em);
   overflow-x: hidden;
   &__header {
     text-align: center;
+    padding-bottom: 1em;
   }
   &__cta {
     transition: background-color 0.3s ease-in-out;

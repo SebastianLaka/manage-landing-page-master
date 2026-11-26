@@ -1,7 +1,7 @@
 import { ref} from 'vue'
 import { defineStore } from 'pinia'
 
-export const useCounterStore = defineStore('counter', () => {
+export const useNavigationStore = defineStore('menu', () => {
   const isMenuOpen = ref(true)
   const isShadow = ref(true)
   const isMenuDesktop = ref(true)

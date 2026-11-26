@@ -1,6 +1,6 @@
 <script lang="ts" setup>
-import { useCounterStore } from '@/stores/counter.ts'
-const store = useCounterStore()
+import { useNavigationStore } from '@/stores/navigation.ts'
+const store = useNavigationStore()
 interface Items {
   id: number
   title: string

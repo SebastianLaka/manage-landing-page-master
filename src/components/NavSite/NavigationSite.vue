@@ -1,12 +1,12 @@
 <script setup lang="ts">
 import { ref } from 'vue'
-import { useCounterStore } from '@/stores/counter.ts'
+import { useNavigationStore } from '@/stores/navigation.ts'
 import Logo from '@/components/ReuseableComponents/Logo.vue'
 import IconHamburger from '@/components/icons/icon-hamburger.svg'
 import IconClose from '@/components/icons/icon-close.svg'
 import NavElements from './NavElements.vue'
 import NavButton from '@/components/ReuseableComponents/ButtonSite.vue'
-const store = useCounterStore()
+const store = useNavigationStore()
 const isWhite = ref(false)
 
 const navItems = ref([
