@@ -82,7 +82,7 @@ const props = defineProps<{
 
 @media (min-width: $desktop-small) {
   .mobile-nav-container {
-    display: none !important;
+    display: none;
   }
 
   .desktop-nav-container {
